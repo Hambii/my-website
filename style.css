@@ -1,0 +1,213 @@
+/* ================= GLOBAL SETTINGS ================= */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    color: #1a1a1a;
+    line-height: 1.6;
+}
+
+/* FIX: This stops the text from stretching across the whole screen */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ================= PROGRAM SECTIONS ================= */
+.program-section {
+    margin-bottom: 40px; /* Standard spacing between topics */
+}
+
+.topic-label {
+    color: #b8860b;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    margin-bottom: 5px; /* Tight gap to the header */
+    display: block;
+}
+
+.program-title {
+    color: #003366;
+    font-size: 1.8rem;
+    margin: 0 0 20px 0; /* Standard gap to the list */
+    font-weight: 600;
+}
+
+/* FIX: Professional Grid for Departments */
+.luxe-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 15px;
+}
+
+.luxe-list li {
+    background: #ffffff;
+    padding: 15px 20px;
+    border: 1px solid #eee;
+    border-left: 4px solid #003366;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+/* ================= NEW DARK & GOLD FOOTER ================= */
+.obic-footer-gold {
+    background-color: #002244; /* Deep Blue Background */
+    color: #ffffff;
+    padding: 60px 0 30px;
+    margin-top: 60px;
+    border-top: 4px solid #FFD700; /* Luxury Gold Top Border */
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.2fr;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-grid h3 {
+    color: #FFD700; /* Gold Header */
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.footer-text {
+    font-size: 0.9rem;
+    color: #e0e0e0;
+}
+
+.gold-accent {
+    color: #FFD700;
+    font-weight: bold;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.8rem;
+    color: #999;
+}
+
+/* Responsive for Mobile */
+@media (max-width: 768px) {
+    .footer-grid { grid-template-columns: 1fr; text-align: center; }
+}/* style.css - Luxury Academic Design */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    color: #1a1a1a;
+    line-height: 1.8;
+}
+
+/* FIX: This centers your content and stops the 'stretched' look */
+.main-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+/* Section Headers */
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-header h1 {
+    color: #0a192f; /* Midnight Navy */
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.gold-divider {
+    width: 60px;
+    height: 4px;
+    background: #d4af37; /* Champagne Gold */
+    margin: 15px auto;
+}
+
+/* Feature Cards (Vision/Mission/Values) */
+.info-card {
+    background: #fdfdfd;
+    border: 1px solid #eee;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-left: 5px solid #d4af37;
+}
+
+.info-card h2 {
+    color: #0a192f;
+    margin-top: 0;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.info-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.info-card ul li {
+    padding: 8px 0;
+    position: relative;
+    padding-left: 25px;
+}
+
+.info-card ul li::before {
+    content: "◈";
+    color: #d4af37;
+    position: absolute;
+    left: 0;
+}
+
+/* Two Column Grid for lists */
+.grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+/* Stylish Footer (As requested: Blue Background, Golden Text) */
+.obic-footer-gold {
+    background-color: #0a192f;
+    color: #ffffff;
+    padding: 60px 0 20px;
+    border-top: 5px solid #d4af37;
+}
+
+.footer-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 40px;
+    padding: 0 20px;
+}
+
+.footer-container h3 {
+    color: #d4af37;
+    text-transform: uppercase;
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.gold-text { color: #d4af37; font-weight: bold; }
+
+@media (max-width: 768px) {
+    .grid-layout, .footer-container { grid-template-columns: 1fr; }
+}
